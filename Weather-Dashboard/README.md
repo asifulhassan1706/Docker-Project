@@ -7,7 +7,7 @@ A simple full‑stack weather dashboard using **React (frontend)**, **FastAPI (b
 ## 📁 Repository Structure
 
 ```
-weather-dashboard/
+Weather-Dashboard/
 ├── README.md
 ├── docker-compose.yml
 ├── .gitignore
